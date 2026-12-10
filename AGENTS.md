@@ -12,16 +12,16 @@ There is no build. The repo is Markdown, plus the helper scripts a skill ships i
 
 - `skills/<category>/<skill>/SKILL.md`: one folder per skill. Its `references/`, `scripts/`, `assets/` and `evals/` sit beside it.
 - Categories today: `interface`, `motion`, `icons`, `workflow`. A category is only a folder for people; agents see one flat list of skill names.
-- `README.md`: why, install, and the catalog under **Skills at a Glance**, one table per category.
+- `README.md`: the skills table first, then the install prompt. Keep it slim; rules live here.
 
 ## Adding a skill of our own
 
-1. **Pick the category.** If none fits, add a folder under `skills/` and a matching heading in the README catalog.
+1. **Pick the category.** If none fits, add a folder under `skills/`. The installer finds a skill up to three folders below `skills/`.
 2. **Name it.** The folder name equals `name`: lowercase letters, digits and single hyphens, at most 64 characters. A name never repeats across categories.
 3. **Frontmatter is `name` and `description` only.** The description says what the skill does and when to use it, in at most 1,024 characters. No keys for one agent.
 4. **Keep `SKILL.md` under 500 lines.** Move the rest to `references/` or `scripts/` and link it from `SKILL.md`.
 5. **Write for every agent.** Name no tool from one agent ("the Read tool", "the Task tool"). Name no home-folder path to the skill; refer to bundled files relative to the skill folder (`scripts/x.py`, `<skill-folder>/scripts/x.py`).
-6. **Add its catalog row** in the README under its category. Leave **Source** empty: a skill written here mentions no source.
+6. **Add its row** to the README skills table, under its category's rows. Leave **Source** empty: a skill written here mentions no source.
 7. **Run the checks** below.
 
 ## Borrowed skills
@@ -30,8 +30,8 @@ A skill from someone else's repo is kept the way its author ships it.
 
 - **Copy it byte-for-byte** from upstream, including keys and files meant for one agent (such as `agents/openai.yaml`).
 - **Put the author's licence in the folder** as `LICENSE.txt`, so the credit travels with every install.
-- **Link the source** in the README catalog's **Source** column, and record it in the table below.
-- **Edit it only when it is needed here**, and list every change in **Changes here**. The catalog then marks it `adapted`.
+- **Link the source** in the README skills table's **Source** column, and record it in the table below.
+- **Edit it only when it is needed here**, and list every change in **Changes here**. The table then marks it `adapted`.
 - **Update it** by copying the new upstream version, then reapplying the listed changes.
 
 | Skill | Source | Commit | Changes here |
@@ -63,4 +63,4 @@ Then ask an agent "what skills are available?" and confirm the new skill is in t
 
 - **No secrets** in any skill. A skill reads a token from an env var or a file the user owns, and never prints it.
 - **No commits or pushes unless asked.**
-- **Keep the README catalog true.** Adding, moving, renaming or removing a skill updates its row in the same change.
+- **Keep the README skills table true.** Adding, moving, renaming or removing a skill updates its row in the same change.
