@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: explore-autumn-palette
+expected_outcome: |
+  Three recoloured clones of node 1561:2403 placed beside it (not over it), each with a distinct autumn palette applied through gradient stops (lighting direction preserved), shadows tinted to the new background, a label per variant, and exported PNGs that were viewed before reporting.

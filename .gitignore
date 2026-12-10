@@ -1,0 +1,20 @@
+# OS
+.DS_Store
+*.log
+
+# Dependencies and script output
+node_modules/
+__pycache__/
+*.pyc
+result_*.json
+
+# Skills installed into this repo while testing — the source is skills/
+.agents/
+.claude/skills/
+.cursor/
+.hermes/
+.pi/
+skills-lock.json
+
+# Claude Code personal settings
+.claude/settings.local.json
