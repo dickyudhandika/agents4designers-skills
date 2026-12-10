@@ -39,8 +39,8 @@
 | | [`better-ui`](skills/interface/better-ui/SKILL.md) | Radius, optical alignment, shadows and icon states | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
 | **Motion** | [`better-motion`](skills/motion/better-motion/SKILL.md) | What to animate, with exact durations, easing and recipes | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
 | | [`apple-design`](skills/motion/apple-design/SKILL.md) | Apple-style fluid motion for the web: springs, gestures, momentum and materials | [emilkowalski/skills](https://github.com/emilkowalski/skills), adapted |
-| **Icons** | [`apple-icon-design`](skills/icons/apple-icon-design/SKILL.md) | Apple-style app icons in Figma: mascots, glass marks, variants and Icon Composer handoff | |
-| **Workflow** | [`review-session`](skills/workflow/review-session/SKILL.md) | A retro on how the work went, with suggested fixes; it changes nothing on its own | |
+| **Icons** | [`apple-icon-design`](skills/icons/apple-icon-design/SKILL.md) | Apple-style app icons in Figma: mascots, glass marks, variants and Icon Composer handoff | Original |
+| **Workflow** | [`review-session`](skills/workflow/review-session/SKILL.md) | A retro on how the work went, with suggested fixes; it changes nothing on its own | Original |
 
 `better-interface` runs the other `better-*` skills, so install them together. Borrowed skills keep their author's licence as `LICENSE.txt`, and [`AGENTS.md`](AGENTS.md#borrowed-skills) lists any change made here.
 

@@ -21,7 +21,7 @@ There is no build. The repo is Markdown, plus the helper scripts a skill ships i
 3. **Frontmatter is `name` and `description` only.** The description says what the skill does and when to use it, in at most 1,024 characters. No keys for one agent.
 4. **Keep `SKILL.md` under 500 lines.** Move the rest to `references/` or `scripts/` and link it from `SKILL.md`.
 5. **Write for every agent.** Name no tool from one agent ("the Read tool", "the Task tool"). Name no home-folder path to the skill; refer to bundled files relative to the skill folder (`scripts/x.py`, `<skill-folder>/scripts/x.py`).
-6. **Add its row** to the README skills table, under its category's rows. Leave **Source** empty: a skill written here mentions no source.
+6. **Add its row** to the README skills table, under its category's rows. Write **Original** in **Source**: the skill was written for this library. A contributor adds their handle, as in `Original, by @handle`.
 7. **Run the checks** below.
 
 ## Borrowed skills
