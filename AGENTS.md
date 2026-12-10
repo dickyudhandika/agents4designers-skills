@@ -37,6 +37,12 @@ A skill from someone else's repo is kept the way its author ships it.
 | Skill | Source | Commit | Changes here |
 |---|---|---|---|
 | `better-interface` | [`jakubkrehel/skills`](https://github.com/jakubkrehel/skills) `skills/better-interface` | `db4bc36` | none |
+| `better-accessibility` | [`jakubkrehel/skills`](https://github.com/jakubkrehel/skills) `skills/better-accessibility` | `db4bc36` | none |
+| `better-layout` | [`jakubkrehel/skills`](https://github.com/jakubkrehel/skills) `skills/better-layout` | `db4bc36` | none |
+| `better-writing` | [`jakubkrehel/skills`](https://github.com/jakubkrehel/skills) `skills/better-writing` | `db4bc36` | none |
+| `better-typography` | [`jakubkrehel/skills`](https://github.com/jakubkrehel/skills) `skills/better-typography` | `db4bc36` | none |
+| `better-colors` | [`jakubkrehel/skills`](https://github.com/jakubkrehel/skills) `skills/better-colors` | `db4bc36` | none |
+| `better-ui` | [`jakubkrehel/skills`](https://github.com/jakubkrehel/skills) `skills/better-ui` | `db4bc36` | none |
 | `better-motion` | [`jakubkrehel/skills`](https://github.com/jakubkrehel/skills) `skills/better-motion` | `db4bc36` | none |
 | `apple-design` | [`emilkowalski/skills`](https://github.com/emilkowalski/skills) `skills/apple-design` | `5feb474` | The description sends app-icon work to `apple-icon-design`. No "Initial Response" block. The measuring pointer names `web-perf` instead of `../animation-performance/SKILL.md`. |
 

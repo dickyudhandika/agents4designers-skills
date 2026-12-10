@@ -135,7 +135,7 @@ Each skill installs flat, as `<folder>/<skill>/`, whatever its category here. In
 
 ## What's included
 
-- **Five skills in four categories**: interface review, motion, Apple-style icons and workflow retros.
+- **Eleven skills in four categories**: the full `better-*` interface family, motion, Apple-style icons and workflow retros.
 - **One format for every agent**: each `SKILL.md` has a lowercase `name` that matches its folder, a `description` of at most 1,024 characters, and fewer than 500 lines.
 - **Credited sources**: a borrowed skill links its repo in the catalog and carries its author's licence.
 - **Rules for adding a skill**: [`AGENTS.md`](AGENTS.md), read by every agent that opens this repo.
@@ -150,14 +150,20 @@ LICENSE                # MIT, for the skills written here
 .gitignore
 skills/
   interface/
-    better-interface/    # one ranked review across seven design domains
+    better-interface/      # one ranked review across seven design domains
+    better-accessibility/  # keyboard, focus, ARIA, forms, zoom (WCAG 2.2)
+    better-layout/         # grouping, alignment, reading order, responsive structure
+    better-writing/        # interface copy: labels, errors, empty states
+    better-typography/     # type scale, spacing, wrapping, truncation
+    better-colors/         # palettes, semantic tokens, contrast
+    better-ui/             # radius, optical alignment, shadows, icon states
   motion/
-    better-motion/       # what to animate, with exact values
-    apple-design/        # Apple-style fluid motion and design foundations for the web
+    better-motion/         # what to animate, with exact values
+    apple-design/          # Apple-style fluid motion and design foundations for the web
   icons/
-    apple-icon-design/   # Apple-style app icons built in Figma
+    apple-icon-design/     # Apple-style app icons built in Figma
   workflow/
-    review-session/      # a retro on how the work went
+    review-session/        # a retro on how the work went
 ```
 
 ## Skills at a Glance
@@ -167,8 +173,14 @@ skills/
 | Skill | What it does | Source |
 |---|---|---|
 | [`better-interface`](skills/interface/better-interface/SKILL.md) | Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, colour, UI polish and motion, and returns one ranked report | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
+| [`better-accessibility`](skills/interface/better-accessibility/SKILL.md) | Reviews and fixes keyboard and focus behaviour, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2 | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
+| [`better-layout`](skills/interface/better-layout/SKILL.md) | Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
+| [`better-writing`](skills/interface/better-writing/SKILL.md) | Writes and reviews interface copy, from labels and errors to empty states and confirmations, in the product's voice | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
+| [`better-typography`](skills/interface/better-typography/SKILL.md) | Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
+| [`better-colors`](skills/interface/better-colors/SKILL.md) | Builds and checks colour systems: palettes, semantic tokens, format conversion and contrast | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
+| [`better-ui`](skills/interface/better-ui/SKILL.md) | Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) |
 
-> `better-interface` hands each domain to a sibling `better-*` skill. Only `better-motion` is in this library so far, so the other six domains come back `Not reviewed` until you add them, for example with `npx skills add jakubkrehel/skills`.
+> `better-interface` runs the whole family: it hands each domain to the `better-*` skill that owns it, including `better-motion` under **Motion**, and merges their findings into one report. Install all seven together. For a diff or pull request it points you to `interface-review`, which is not in this library.
 
 ### Motion
 
@@ -192,7 +204,7 @@ skills/
 ## Documentation
 
 - **Start here**: [`README.md`](README.md) · [`AGENTS.md`](AGENTS.md)
-- **Skills**: [`better-interface`](skills/interface/better-interface/SKILL.md) · [`better-motion`](skills/motion/better-motion/SKILL.md) · [`apple-design`](skills/motion/apple-design/SKILL.md) · [`apple-icon-design`](skills/icons/apple-icon-design/SKILL.md) · [`review-session`](skills/workflow/review-session/SKILL.md)
+- **Skills**: [`better-interface`](skills/interface/better-interface/SKILL.md) · [`better-accessibility`](skills/interface/better-accessibility/SKILL.md) · [`better-layout`](skills/interface/better-layout/SKILL.md) · [`better-writing`](skills/interface/better-writing/SKILL.md) · [`better-typography`](skills/interface/better-typography/SKILL.md) · [`better-colors`](skills/interface/better-colors/SKILL.md) · [`better-ui`](skills/interface/better-ui/SKILL.md) · [`better-motion`](skills/motion/better-motion/SKILL.md) · [`apple-design`](skills/motion/apple-design/SKILL.md) · [`apple-icon-design`](skills/icons/apple-icon-design/SKILL.md) · [`review-session`](skills/workflow/review-session/SKILL.md)
 - **Format and installer**: [Agent Skills specification](https://agentskills.io/specification) · [`skills` CLI](https://github.com/vercel-labs/skills)
 
 ## Customising
