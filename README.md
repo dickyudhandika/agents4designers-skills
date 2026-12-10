@@ -20,7 +20,7 @@
     &nbsp;·&nbsp;
     <a href="#install">🚀 Install</a>
     &nbsp;·&nbsp;
-    <a href="AGENTS.md">🧩 Add a skill</a>
+    <a href="#contribute">🧩 Contribute</a>
   </p>
 </div>
 
@@ -59,6 +59,21 @@ Then list the skills you can use now.
 ```
 
 To install only some, name them in the prompt. To update, ask your agent to run `npx skills update`.
+
+## Contribute
+
+Paste this into your agent, with your skill filled in:
+
+```text
+Add a skill to github.com/dickyudhandika/agents4designers-skills.
+The skill: <its name and folder, or a link to the repo it comes from>.
+Fork and clone the repo, read AGENTS.md, and follow it:
+put the skill in skills/<category>/<skill-name>/ and add its row to the README skills table.
+If it comes from someone else's repo, copy it unchanged, add their licence as LICENSE.txt,
+and record it in the Borrowed skills table in AGENTS.md.
+Run the checks in AGENTS.md, then open a pull request that says what the skill does
+and where it came from.
+```
 
 ## License
 
